@@ -1,9 +1,6 @@
 # app-dev
 My first repository
 
-**bold text**
-My favorite movies
-
 # H1
 Twilight saga
 
@@ -11,7 +8,7 @@ Twilight saga
 Final Destination
 
 *italicized text*
-My favorite series
+My favorite series and movies
 
 ### H3
 Alice in Borderland
